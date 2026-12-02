@@ -1,4 +1,4 @@
-name: Deploy JVT to GitHub Pages
+name: Publish JVT website
 
 on:
   push:
